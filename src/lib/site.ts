@@ -24,7 +24,8 @@ import {
 export const site = {
   name: "DevOps Markaz Tech",
   legalName: "DevOps Markaz Tech Pvt. Ltd.",
-  url: "https://devopsmarkaztech.com",
+  /** Canonical origin: the apex domain redirects here, so sitemap and canonical URLs must use www. */
+  url: "https://www.devopsmarkaztech.com",
   tagline: "Empowering Businesses with Technology & Creativity",
   description:
     "DevOps Markaz Tech builds innovative software, scalable cloud solutions and digital experiences — custom software, web & mobile apps, Cloud & DevOps, UI/UX and e-commerce from Islamabad, Pakistan.",
