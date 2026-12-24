@@ -17,6 +17,7 @@ import {
   Eye,
   Heart,
   Zap,
+  Headset,
   type LucideIcon,
 } from "lucide-react";
 
@@ -125,6 +126,17 @@ export const services: Service[] = [
       "Custom storefronts and headless commerce with secure payments, inventory management and analytics that turn visitors into customers.",
     features: ["Custom & headless stores", "Payment gateway integration", "Inventory & order management", "Conversion optimization"],
     tech: ["Shopify", "WooCommerce", "Stripe", "Next.js Commerce"],
+  },
+  {
+    slug: "ai-receptionist",
+    title: "AI Receptionists & Voice Agents",
+    icon: Headset,
+    summary:
+      "Custom AI receptionists that answer every call, book appointments and take messages — for any type of business.",
+    description:
+      "We build AI receptionists like Iris, our receptionist for medical clinics, tailored to your business: they answer on your own number 24/7, book into your existing system, answer questions in your own words and hand over to your team when a caller needs a person.",
+    features: ["24/7 call answering on your own number", "Bookings into your calendar or CRM", "Messages, call transcripts & a staff portal", "Clinics, salons, law firms, restaurants & more"],
+    tech: ["Voice AI", "Speech-to-text", "LLM agents", "Calendar & CRM integrations"],
   },
   {
     slug: "consulting",
@@ -281,6 +293,17 @@ export const projects: Project[] = [
     screens: ["/apps/cuebook/screen-1.png", "/apps/cuebook/screen-2.png"],
     url: "https://play.google.com/store/apps/details?id=com.cuebook.app",
     tags: ["Android", "Club Management", "Offline-first"],
+  },
+  {
+    slug: "larkspur",
+    title: "Larkspur – Iris AI Receptionist",
+    kind: "Web App",
+    category: "AI · Healthcare",
+    description:
+      "Iris is an AI receptionist for medical clinics. She answers calls 24/7, books, moves and cancels appointments in the practice system, answers patients' questions and takes messages, with a portal for the team. We build custom AI receptionists for any type of business.",
+    image: "/projects/larkspur.jpg",
+    url: "https://saraaireceptionist.vercel.app/",
+    tags: ["Voice AI", "Healthcare", "Custom AI Receptionists"],
   },
   {
     slug: "tourism",
