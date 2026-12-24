@@ -8,7 +8,7 @@ import { projects } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Our Apps",
   description:
-    "Android apps designed and built by DevOps Markaz Tech — Translita Offline Translator, Unbreakable App Blocker, Money Manager Expense Tracker and Evenly Split.",
+    "Android apps designed and built by DevOps Markaz Tech — Translita Offline Translator, Unbreakable App Blocker, Money Manager Expense Tracker, Evenly Split and CueBook Snooker Club Manager.",
   alternates: { canonical: "/apps" },
 };
 

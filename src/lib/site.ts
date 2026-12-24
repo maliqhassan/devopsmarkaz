@@ -270,6 +270,19 @@ export const projects: Project[] = [
     tags: ["Android", "Group Expenses", "8 Languages"],
   },
   {
+    slug: "cuebook",
+    title: "CueBook: Snooker Club Manager",
+    kind: "Mobile App",
+    category: "Mobile App · Business",
+    description:
+      "Replaces the paper register at snooker club counters — table timers, bills, udhaar khata, expenses and day close, with live owner monitoring. Works offline, in English and Urdu.",
+    image: "/apps/cuebook/screen-1.png",
+    icon: "/projects/apps/cuebook-icon.png",
+    screens: ["/apps/cuebook/screen-1.png", "/apps/cuebook/screen-2.png"],
+    url: "https://play.google.com/store/apps/details?id=com.cuebook.app",
+    tags: ["Android", "Club Management", "Offline-first"],
+  },
+  {
     slug: "tourism",
     title: "Travel & Tourism Booking Platform",
     kind: "Web App",
