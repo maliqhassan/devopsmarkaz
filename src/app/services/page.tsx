@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Check } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Check } from "lucide-react";
 import { PageHero } from "@/components/sections/PageHero";
 import { Process } from "@/components/sections/Process";
 import { CTA } from "@/components/sections/CTA";
@@ -29,7 +30,7 @@ export default function ServicesPage() {
       />
 
       <section className="container-x space-y-8 pb-16">
-        {services.map(({ slug, title, icon: Icon, description, features, tech }, i) => (
+        {services.map(({ slug, href, title, icon: Icon, description, features, tech }, i) => (
           <Reveal key={slug}>
             <div id={slug} className="scroll-mt-28">
               <SpotlightCard>
@@ -50,6 +51,14 @@ export default function ServicesPage() {
                         </span>
                       ))}
                     </div>
+                    {href && (
+                      <Link
+                        href={href}
+                        className="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-white transition-colors hover:text-brand-2"
+                      >
+                        See the full {title} page <ArrowRight className="size-4" />
+                      </Link>
+                    )}
                   </div>
                   <ul className="grid content-center gap-3 sm:grid-cols-2 lg:grid-cols-1">
                     {features.map((f) => (

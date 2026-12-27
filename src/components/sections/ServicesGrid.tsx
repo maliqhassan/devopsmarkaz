@@ -7,9 +7,9 @@ import { services } from "@/lib/site";
 export function ServicesGrid() {
   return (
     <Stagger className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-      {services.map(({ slug, title, icon: Icon, summary }, i) => (
+      {services.map(({ slug, href, title, icon: Icon, summary }, i) => (
         <StaggerItem key={slug}>
-          <Link href={`/services#${slug}`} className="block h-full">
+          <Link href={href ?? `/services#${slug}`} className="block h-full">
             <SpotlightCard>
               <div className="flex h-full flex-col p-7 md:p-8">
                 <div className="flex items-start justify-between">

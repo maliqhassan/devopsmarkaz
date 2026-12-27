@@ -49,6 +49,7 @@ export const site = {
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
+  { href: "/ai-receptionist", label: "AI Receptionist" },
   { href: "/projects", label: "Projects" },
   { href: "/apps", label: "Apps" },
   { href: "/about", label: "About Us" },
@@ -70,6 +71,8 @@ export type Service = {
   description: string;
   features: string[];
   tech: string[];
+  /** Own page for this service, if it has one. */
+  href?: string;
 };
 
 export const services: Service[] = [
@@ -130,6 +133,7 @@ export const services: Service[] = [
   },
   {
     slug: "ai-receptionist",
+    href: "/ai-receptionist",
     title: "AI Receptionists & Voice Agents",
     icon: Headset,
     summary:
