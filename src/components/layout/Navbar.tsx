@@ -48,13 +48,13 @@ export function Navbar() {
         >
           <Logo />
 
-          <ul className="hidden items-center gap-1 lg:flex">
+          <ul className="hidden items-center gap-1 xl:flex">
             {navLinks.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
                   className={clsx(
-                    "relative block rounded-full px-4 py-2 text-sm font-medium transition-colors",
+                    "relative block whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors",
                     isActive(link.href) ? "text-white" : "text-zinc-400 hover:text-white",
                   )}
                 >
@@ -74,7 +74,7 @@ export function Navbar() {
           <div className="flex items-center gap-2">
             <Link
               href="/contact"
-              className="group hidden items-center gap-1.5 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-ink transition hover:bg-brand-2 sm:inline-flex"
+              className="group hidden items-center gap-1.5 whitespace-nowrap rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-ink transition hover:bg-brand-2 sm:inline-flex"
             >
               Get a Quote
               <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -82,7 +82,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}
-              className="grid size-10 place-items-center rounded-full border border-white/10 bg-white/5 text-white lg:hidden"
+              className="grid size-10 place-items-center rounded-full border border-white/10 bg-white/5 text-white xl:hidden"
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
             >
@@ -109,7 +109,7 @@ export function Navbar() {
             animate={{ clipPath: "circle(150% at 100% 0%)" }}
             exit={{ clipPath: "circle(0% at 100% 0%)" }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 z-40 flex flex-col bg-ink/95 px-6 pb-10 pt-28 backdrop-blur-xl lg:hidden"
+            className="fixed inset-0 z-40 flex flex-col bg-ink/95 px-6 pb-10 pt-28 backdrop-blur-xl xl:hidden"
           >
             <div aria-hidden className="pointer-events-none absolute inset-0 bg-grid mask-radial opacity-60" />
             <ul className="relative space-y-2">
