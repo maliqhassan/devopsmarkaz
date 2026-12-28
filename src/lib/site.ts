@@ -18,6 +18,7 @@ import {
   Heart,
   Zap,
   Headset,
+  Wrench,
   type LucideIcon,
 } from "lucide-react";
 
@@ -100,14 +101,27 @@ export const services: Service[] = [
   },
   {
     slug: "cloud-devops",
-    title: "Cloud & DevOps",
+    href: "/cloud-services",
+    title: "Cloud, AWS & DevOps",
     icon: Cloud,
     summary:
-      "Automation, scalability and cloud infrastructure that boost performance and cut costs.",
+      "AWS and cloud setup, migration and automation that boost performance and cut costs.",
     description:
-      "We design resilient cloud architectures, automate your delivery pipeline and keep production healthy — so your team ships faster with confidence.",
-    features: ["CI/CD pipelines", "Docker & Kubernetes", "Infrastructure as Code", "Monitoring & cost optimization"],
+      "We set up and migrate businesses to AWS, Azure and Google Cloud, design resilient architectures and automate your delivery pipeline — so your team ships faster with confidence.",
+    features: ["AWS setup & cloud migration", "CI/CD pipelines", "Docker, Kubernetes & Infrastructure as Code", "Monitoring & cost optimization"],
     tech: ["AWS", "Azure", "GCP", "Kubernetes", "Terraform"],
+  },
+  {
+    slug: "cloud-maintenance",
+    href: "/cloud-services#maintenance",
+    title: "Cloud Maintenance & Support",
+    icon: Wrench,
+    summary:
+      "Ongoing care for your servers, websites and apps — updates, monitoring, backups and security.",
+    description:
+      "We look after your cloud month after month: updates and security patches, monitoring with alerts, tested backups, access reviews and cost checks, with a clear monthly report.",
+    features: ["Updates & security patches", "Uptime monitoring & alerts", "Backups & test restores", "Monthly cost & health reports"],
+    tech: ["AWS", "Linux", "Monitoring", "Backups", "Security"],
   },
   {
     slug: "ui-ux",

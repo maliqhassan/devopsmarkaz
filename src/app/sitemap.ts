@@ -25,5 +25,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: [a.icon, ...a.screens].map(abs),
   }));
 
-  return [...pages, ...appPages];
+  // Service pages that are not in the main navigation.
+  const servicePages: MetadataRoute.Sitemap = ["/cloud-services"].map((path) => ({
+    url: abs(path),
+    lastModified,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  return [...pages, ...servicePages, ...appPages];
 }
