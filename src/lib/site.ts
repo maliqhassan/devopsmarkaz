@@ -49,7 +49,7 @@ export const site = {
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
-  { href: "/ai-receptionist", label: "AI Receptionist" },
+  { href: "/ai-receptionist", label: "AI Receptionist", highlight: true },
   { href: "/projects", label: "Projects" },
   { href: "/apps", label: "Apps" },
   { href: "/about", label: "About Us" },
